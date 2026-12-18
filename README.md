@@ -46,6 +46,7 @@ Below is a breakdown of leading SaaS platforms for creator discovery, campaign t
 | **[Julius](https://juliusworks.com/)** 📋 | Influencer database & campaign outreach tool with verified creator data. | Starting at ~$24,000/year (sales custom quote) | 7-day demo trial for agency requests | **$5.6 Million Revenue** (Acquired HYPR Brands) |
 | **[Creator.co](https://creator.co/)** 🌟 | Self-serve & managed creator collaboration & automated campaign hub. | Starting at $199/month (Self-Serve) or $2,199/month (Managed) | 7-day free trial on Self-Serve plan (up to 5 creator outreach limit) | **$4.2 Million Revenue** ($1.93M total funding) |
 | **[Influencity](https://influencity.com/)** 📈 | AI-driven creator audience demographics analysis & campaign management. | Starting at $318/month (Professional tier) | 7-day free trial (up to 5 profile analyses limit) | **$3.5 Million Revenue** (Private bootstrap growth) |
+| **[MentionDock](https://mentiondock.com/)** | Find Instagram and TikTok creators by topic and follower range, then review recent posts before sending samples. | $9 one-time credit pack or $15/month | New Google accounts receive 2,500 trial credits for six months (up to 25 creator profiles at current rates) | Undisclosed |
 
 ---
 
